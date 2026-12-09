@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заголовок страницы</title>
+  <meta name="description" content="Краткое описание страницы для поисковиков">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="/">Мой сайт</a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="#about">О проекте</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>Главный заголовок страницы</h1>
+      <p>Вводный абзац с ключевой информацией о странице или продукте.</p>
+    </section>
+
+    <section id="services">
+      <h2>Раздел с возможностями</h2>
+      <article>
+        <h3>Пункт 1</h3>
+        <p>Описание первого блока или карточки.</p>
+      </article>
+      <article>
+        <h3>Пункт 2</h3>
+        <p>Описание второго блока или карточки.</p>
+      </article>
+    </section>
+
+    <section id="contacts">
+      <h2>Связаться с нами</h2>
+      <form action="/submit" method="post">
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Мой сайт. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
